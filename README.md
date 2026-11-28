@@ -10,4 +10,5 @@
 
 npm run check\
 npm run build\
-npm run start
+npm run start - для получения чеков\
+npm run delivery - для расчета стоимости доставки
