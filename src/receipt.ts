@@ -10,3 +10,4 @@ function printReceipt(price: number, percent: number, name: string): void {
 }
 
 printReceipt(2000, 15, "Андрей")
+printReceipt(1500,20,"Борис")
