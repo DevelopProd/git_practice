@@ -6,7 +6,8 @@
   "scripts": {
     "check": "tsc --noEmit",
     "build": "tsc",
-    "start": "node dist/receipt.js"
+    "start": "node dist/receipt.js",
+    "devlivery": "node dist/devilery.js"
   },
   "devDependencies": {
     "typescript": "5.8.2"
