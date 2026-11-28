@@ -1,4 +1,4 @@
-const receiptTitle = "Чек со скидкой"
+const receiptTitle = "Учебный чек"
 
 function calcDiscountedPrice(price: number, percent: number): number {
   return price - (price * percent) / 100 
